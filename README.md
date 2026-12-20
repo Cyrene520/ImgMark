@@ -29,7 +29,7 @@ Python环境自行安装
 ```bash
 pip install Pillow
 ```
-然后直接运行脚本
+运行脚本（记得改完路径再跑）
 ```bash
 python 水印.py
 ```
