@@ -22,6 +22,8 @@
 ---
 ##  如何使用？
 
+Python环境自行安装
+
  依赖安装
 
 ```bash
@@ -45,7 +47,7 @@ input_folder_path = "C"
 输入文件夹里有多少图片文件就输出多少
 
 output_folder_path = "Cyrene"
-输出文件夹（同上写路径）
+输出文件夹（同上需填写完整路径）
 
 watermark_text = "我是水印"
 水印文字（暂不支持添加汉字水印）
